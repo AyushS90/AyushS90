@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Ayush!
 
-Second-year **B.Tech CSE (AI & ML)** undergraduate at **Axis Institute of Technology and Management (AITM)**, **AKTU** — building clean frontend interfaces and exploring applied AI/ML.
+Frontend Developer, UI/UX Designer & AI/ML Explorer building practical student products from India.
 
 ---
 
