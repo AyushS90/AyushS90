@@ -1,69 +1,72 @@
-# Hi there 👋, I'm Ayush!
-
-Frontend Developer, UI/UX Designer & AI/ML Explorer building practical student products from India.
+# Hi there 👋, I'm Ayush Singh!
 
 ---
 
-### 👋 About Me
+### 💫 About Me
 
 Second-year **B.Tech CSE (AI & ML)** undergraduate at **Axis Institute of Technology and Management (AITM)**, **AKTU**, exploring the intersection of **Frontend Development**, **UI/UX Design**, and **Applied AI/ML**.
 
-- 🌱 **Focus Areas:** Modern Web Interfaces (`HTML`, `CSS`, `JavaScript`, `React.js`), Generative AI & Prompt Engineering, and UI/UX Design
-- 🛠️ **Building:** Practical student projects blending clean product design with emerging tech & hardware-software integration
-- 🎯 **Currently Exploring:** React.js ecosystems, LLM/Agent workflows, and Cloud fundamentals
-
----
-
-### 🚀 Featured Projects
-
-| Project | Overview | Tech Stack |
-| :--- | :--- | :--- |
-| **[HackyFi](https://github.com/AyushS90/HackyFi)** | 3D student tech event & hackathon radar with live filtering, `Ctrl+K` command palette, comparison matrix, and `.ics` calendar export. | `HTML` · `CSS` · `JavaScript` · `Three.js` · `FastAPI` · `SQLite` |
-| **[Voltix Home](https://github.com/AyushS90/Voltix_Home-)** | Smart home & ESP32-CAM access-control prototype combining dashboard UI, smart device interaction, and physical layout design. | `Next.js` · `React` · `TypeScript` · `MQTT` · `ESP32-CAM` |
+- 🌟 **Interests:** Frontend Development, UI/UX & Product Design, Generative AI, and Hardware-Software Integration
+- 🛠️ **Building:** Practical developer tools & smart systems like [HackyFi](https://github.com/AyushS90/HackyFi) and [Voltix Home](https://github.com/AyushS90/Voltix_Home-)
+- 📚 **Currently Learning:** React.js ecosystems, LLM & Agent workflows, and Cloud fundamentals
+- 🌐 **Communities:** Google Developer Groups (GDG) · Google for Developers · NVIDIA Developer Program · AWS Student Builder Centre
+- 🎯 **Goal:** Build well-crafted software products, contribute to open source, and grow in the developer community
 
 ---
 
 ### 💻 Tech Stack & Tools
 
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=py,c,html,css,js,react,nextjs,ts,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
 </p>
 
-<p align="center">
-  <sub>Also working with: <strong>FastAPI</strong> · <strong>SQLite</strong> · <strong>Three.js</strong> · <strong>Canva</strong> · <strong>AWS &amp; Google Cloud Basics</strong> · <strong>GenAI Tools</strong></sub>
-</p>
+<sub>Also exploring: <strong>FastAPI</strong> · <strong>SQLite</strong> · <strong>Three.js</strong> · <strong>Canva</strong> · <strong>AWS &amp; Google Cloud Basics</strong> · <strong>Generative AI</strong></sub>
 
 ---
 
-### 🌐 Communities & Certifications
+### 🚀 Featured Projects
 
-**Communities:** Google Developer Groups (GDG) · Google for Developers · NVIDIA Developer Program · AWS Student Builder Centre
-
-| Credential | Issuer | Timeline |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| **Gemini Certified University Student** | Google | July 2026 |
-| **Prompt Design in Agent Platform** | Google | July 2026 |
-| **Generative AI & Cloud Computing Internship** | AICTE \| IBM SkillsBuild | July 2026 |
-| **Cloud Computing** | NPTEL | Completed |
+| **[HackyFi](https://github.com/AyushS90/HackyFi)** | 3D student tech event & hackathon radar featuring live filtering, `Ctrl+K` command palette, comparison matrix, and `.ics` calendar export. | `HTML` · `CSS` · `JavaScript` · `Three.js` · `FastAPI` · `SQLite` |
+| **[Voltix Home](https://github.com/AyushS90/Voltix_Home-)** | Smart home security & ESP32-CAM access-control prototype combining dashboard UI, device interaction, and physical model design. | `Next.js` · `React` · `TypeScript` · `MQTT` · `ESP32-CAM` |
 
 ---
 
-### 📊 GitHub Activity
+### 🏅 Certifications
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyushS90&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AyushS90&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AyushS90&theme=tokyonight" alt="Top Languages" />
-</div>
+| Provider | Credential | Timeline |
+| :--- | :--- | :--- |
+| **Google** | Gemini Certified University Student | July 2026 |
+| **Google** | Prompt Design in Agent Platform | July 2026 |
+| **AICTE \| IBM SkillsBuild** | Generative AI & Cloud Computing Internship | July 2026 |
+| **NPTEL** | Cloud Computing | Completed |
 
 ---
 
-### 📫 Connect
+### 📊 Analytics
 
-<p align="center">
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AyushS90&theme=tokyonight" alt="GitHub Stats" />
+    </td>
+    <td align="center">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyushS90&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AyushS90&theme=tokyonight" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🌐 Let's Connect
+
+<p align="left">
   <a href="https://github.com/AyushS90">
     <img src="https://img.shields.io/badge/GitHub-AyushS90-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
