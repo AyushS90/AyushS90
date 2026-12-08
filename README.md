@@ -1,72 +1,69 @@
-# Hi there 👋, I'm Ayush Singh!
+# Hi there 👋, I'm Ayush!
 
-B.Tech CSE (AI & ML) second-year undergraduate from India, exploring **Frontend Development**, **UI/UX Design**, and **Applied AI/ML** by building real-world projects.
-
----
-
-### 💫 About Me
-
-- 🌟 **Interests:** Frontend Development, UI/UX & Product Design, Generative AI, and Hardware-Software Integration
-- 🛠️ **Building:** Practical developer tools & smart systems like [HackyFi](https://github.com/AyushS90/HackyFi) and [Voltix Home](https://github.com/AyushS90/Voltix_Home-)
-- 📚 **Currently Learning:** React.js ecosystems, LLM & Agent workflows, and Cloud fundamentals
-- 🌐 **Communities:** Google Developer Groups (GDG) · Google for Developers · NVIDIA Developer Program · AWS Student Builder Centre
-- 🎯 **Goal:** Build well-crafted software products, contribute to open source, and grow in the developer community
+Second-year **B.Tech CSE (AI & ML)** undergraduate at **Axis Institute of Technology and Management (AITM)**, **AKTU** — building clean frontend interfaces and exploring applied AI/ML.
 
 ---
 
-### 💻 Tech Stack & Tools
+### 👋 About Me
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,c,html,css,js,react,nextjs,ts,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
-</p>
+Second-year **B.Tech CSE (AI & ML)** undergraduate at **Axis Institute of Technology and Management (AITM)**, **AKTU**, exploring the intersection of **Frontend Development**, **UI/UX Design**, and **Applied AI/ML**.
 
-<sub>Also exploring: <strong>FastAPI</strong> · <strong>SQLite</strong> · <strong>Three.js</strong> · <strong>Canva</strong> · <strong>AWS &amp; Google Cloud Basics</strong> · <strong>Generative AI</strong></sub>
+- 🌱 **Focus Areas:** Modern Web Interfaces (`HTML`, `CSS`, `JavaScript`, `React.js`), Generative AI & Prompt Engineering, and UI/UX Design
+- 🛠️ **Building:** Practical student projects blending clean product design with emerging tech & hardware-software integration
+- 🎯 **Currently Exploring:** React.js ecosystems, LLM/Agent workflows, and Cloud fundamentals
 
 ---
 
 ### 🚀 Featured Projects
 
-| Project | Description | Stack |
+| Project | Overview | Tech Stack |
 | :--- | :--- | :--- |
-| **[HackyFi](https://github.com/AyushS90/HackyFi)** | 3D student tech event & hackathon radar featuring live filtering, `Ctrl+K` command palette, comparison matrix, and `.ics` calendar export. | `HTML` · `CSS` · `JavaScript` · `Three.js` · `FastAPI` · `SQLite` |
-| **[Voltix Home](https://github.com/AyushS90/Voltix_Home-)** | Smart home security & ESP32-CAM access-control prototype combining dashboard UI, device interaction, and physical model design. | `Next.js` · `React` · `TypeScript` · `MQTT` · `ESP32-CAM` |
+| **[HackyFi](https://github.com/AyushS90/HackyFi)** | 3D student tech event & hackathon radar with live filtering, `Ctrl+K` command palette, comparison matrix, and `.ics` calendar export. | `HTML` · `CSS` · `JavaScript` · `Three.js` · `FastAPI` · `SQLite` |
+| **[Voltix Home](https://github.com/AyushS90/Voltix_Home-)** | Smart home & ESP32-CAM access-control prototype combining dashboard UI, smart device interaction, and physical layout design. | `Next.js` · `React` · `TypeScript` · `MQTT` · `ESP32-CAM` |
 
 ---
 
-### 🏅 Certifications
+### 💻 Tech Stack & Tools
 
-| Provider | Credential | Timeline |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,html,css,js,react,nextjs,ts,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
+</p>
+
+<p align="center">
+  <sub>Also working with: <strong>FastAPI</strong> · <strong>SQLite</strong> · <strong>Three.js</strong> · <strong>Canva</strong> · <strong>AWS &amp; Google Cloud Basics</strong> · <strong>GenAI Tools</strong></sub>
+</p>
+
+---
+
+### 🌐 Communities & Certifications
+
+**Communities:** Google Developer Groups (GDG) · Google for Developers · NVIDIA Developer Program · AWS Student Builder Centre
+
+| Credential | Issuer | Timeline |
 | :--- | :--- | :--- |
-| **Google** | Gemini Certified University Student | July 2026 |
-| **Google** | Prompt Design in Agent Platform | July 2026 |
-| **AICTE \| IBM SkillsBuild** | Generative AI & Cloud Computing Internship | July 2026 |
-| **NPTEL** | Cloud Computing | Completed |
+| **Gemini Certified University Student** | Google | July 2026 |
+| **Prompt Design in Agent Platform** | Google | July 2026 |
+| **Generative AI & Cloud Computing Internship** | AICTE \| IBM SkillsBuild | July 2026 |
+| **Cloud Computing** | NPTEL | Completed |
 
 ---
 
-### 📊 Analytics
+### 📊 GitHub Activity
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AyushS90&theme=tokyonight" alt="GitHub Stats" />
-    </td>
-    <td align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyushS90&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AyushS90&theme=tokyonight" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AyushS90&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AyushS90&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AyushS90&theme=tokyonight" alt="Top Languages" />
+</div>
 
 ---
 
-### 🌐 Let's Connect
+### 📫 Connect
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/AyushS90">
     <img src="https://img.shields.io/badge/GitHub-AyushS90-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
