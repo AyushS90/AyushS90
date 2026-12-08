@@ -14,7 +14,7 @@
 
 ### 👋 About Me
 
-Second-year **B.Tech CSE (AI & ML)** undergraduate at **Axis Institute of Technology and Management (AITM)**, **AKTU**, exploring the intersection of **Frontend Development**, **UI/UX Design**, and **Applied AI/ML**.
+Second-year **B.Tech in Computer Science and Engineering (Artificial Intelligence & Machine Learning)** undergraduate at **Axis Institute of Technology and Management (AITM)**, **Dr. A.P.J. Abdul Kalam Technical University (AKTU)**, exploring the intersection of **Frontend Development**, **UI/UX Design**, and **Applied AI/ML**.
 
 - 🌱 **Focus Areas:** Modern Web Interfaces (`HTML`, `CSS`, `JavaScript`, `React.js`), Generative AI & Prompt Engineering, and UI/UX Design
 - 🛠️ **Building:** Practical student projects blending clean product design with emerging tech & hardware-software integration
