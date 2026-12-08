@@ -4,7 +4,7 @@
 
 ### 💫 About Me
 
-Second-year **B.Tech CSE (AI & ML)** undergraduate at **Axis Institute of Technology and Management (AITM)**, **AKTU**, exploring the intersection of **Frontend Development**, **UI/UX Design**, and **Applied AI/ML**.
+I'm a Second-year **B.Tech in Computer Science and Engineering (Artificial Intelligence & Machine Learning)** undergraduate at **Axis Institute of Technology and Management (AITM)**, **AKTU**, exploring the intersection of **Frontend Development**, **UI/UX Design**, and **Applied AI/ML**.
 
 - 🌟 **Interests:** Frontend Development, UI/UX & Product Design, Generative AI, and Hardware-Software Integration
 - 🛠️ **Building:** Practical developer tools & smart systems like [HackyFi](https://github.com/AyushS90/HackyFi) and [Voltix Home](https://github.com/AyushS90/Voltix_Home-)
