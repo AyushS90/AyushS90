@@ -42,9 +42,8 @@ I'm a Second-year **B.Tech in Computer Science and Engineering (Artificial Intel
 | **ISRO \| IIRS** | AI/ML for HydroInformatics |
 | **NASA** | Open Science 101 |
 | **Anthropic** | AI Fluency: Framework & Foundations |
-| **McKinsey & Company** | McKinsey Forward Program (Strategic Thinking) |
+| **McKinsey & Company** | McKinsey Forward Program |
 | **AICTE \| IBM SkillsBuild** | Generative AI & Cloud Computing Internship |
-| **NPTEL** | Cloud Computing |
 
 ---
 
