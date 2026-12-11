@@ -17,7 +17,7 @@ I'm a Second-year **B.Tech in Computer Science and Engineering (Artificial Intel
 ### 💻 Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,c,html,css,js,react,nextjs,ts,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=py,c,html,css,js,react,nextjs,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
 </p>
 
 <sub>Also exploring: <strong>FastAPI</strong> · <strong>SQLite</strong> · <strong>Three.js</strong> · <strong>Canva</strong> · <strong>AWS &amp; Google Cloud Basics</strong> · <strong>Generative AI</strong></sub>
