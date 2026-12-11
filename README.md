@@ -36,7 +36,7 @@ I'm a Second-year **B.Tech in Computer Science and Engineering (Artificial Intel
 ### 🏅 Certifications
 
 | Provider | Credential |
-| :--- | :--- | :--- |
+| :--- | :--- |
 | **Google** | Gemini Certified University Student |
 | **Google** | Prompt Design in Agent Platform |
 | **ISRO \| IIRS** | AI/ML for HydroInformatics |
