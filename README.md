@@ -35,16 +35,16 @@ I'm a Second-year **B.Tech in Computer Science and Engineering (Artificial Intel
 
 ### 🏅 Certifications
 
-| Provider | Credential | Timeline |
+| Provider | Credential |
 | :--- | :--- | :--- |
-| **Google** | Gemini Certified University Student | July 2026 |
-| **Google** | Prompt Design in Agent Platform | July 2026 |
-| **ISRO \| IIRS** | AI/ML for HydroInformatics | Dec 2026 |
-| **NASA** | Open Science 101 | Dec 2026 |
-| **Anthropic** | AI Fluency: Framework & Foundations | Sep 2026 |
-| **McKinsey & Company** | McKinsey Forward Program (Strategic Thinking) | Dec 2026 |
-| **AICTE \| IBM SkillsBuild** | Generative AI & Cloud Computing Internship | July 2026 |
-| **NPTEL** | Cloud Computing | Completed |
+| **Google** | Gemini Certified University Student |
+| **Google** | Prompt Design in Agent Platform |
+| **ISRO \| IIRS** | AI/ML for HydroInformatics |
+| **NASA** | Open Science 101 |
+| **Anthropic** | AI Fluency: Framework & Foundations |
+| **McKinsey & Company** | McKinsey Forward Program (Strategic Thinking) |
+| **AICTE \| IBM SkillsBuild** | Generative AI & Cloud Computing Internship |
+| **NPTEL** | Cloud Computing |
 
 ---
 
